@@ -1,0 +1,172 @@
+{
+  "items": [
+    {
+      "label": "Bait Bag",
+      "imagePath": "/items/bait-bag.png"
+    },
+    {
+      "label": "Bombs",
+      "imagePath": "/items/bombs.png"
+    },
+    {
+      "label": "Boomerang",
+      "imagePath": "/items/boomerang.png"
+    },
+    {
+      "label": "Cabana Deed",
+      "imagePath": "/items/cabana-deed.png"
+    },
+    {
+      "label": "Deku Leaf",
+      "imagePath": "/items/deku-leaf.png"
+    },
+    {
+      "label": "Delivery Bag",
+      "imagePath": "/items/delivery-bag.png"
+    },
+    {
+      "label": "Din's Pearl",
+      "imagePath": "/items/dins-pearl.png"
+    },
+    {
+      "label": "Empty Bottle",
+      "imagePath": "/items/empty-bottle.png"
+    },
+    {
+      "label": "Farore's Pearl",
+      "imagePath": "/items/farores-pearl.png"
+    },
+    {
+      "label": "Ghost Ship Chart",
+      "imagePath": "/items/ghost-ship-chart.png"
+    },
+    {
+      "label": "Grappling Hook",
+      "imagePath": "/items/grappling-hook.png"
+    },
+    {
+      "label": "Hookshot",
+      "imagePath": "/items/hookshot.png"
+    },
+    {
+      "label": "Iron Boots",
+      "imagePath": "/items/iron-boots.png"
+    },
+    {
+      "label": "Maggie's Letter",
+      "imagePath": "/items/maggies-letter.png"
+    },
+    {
+      "label": "Moblin's Letter",
+      "imagePath": "/items/moblins-letter.png"
+    },
+    {
+      "label": "Nayru's Pearl",
+      "imagePath": "/items/nayrus-pearl.png"
+    },
+    {
+      "label": "Note to Mom",
+      "imagePath": "/items/note-to-mom.png"
+    },
+    {
+      "label": "Power Bracelets",
+      "imagePath": "/items/power-bracelets.png"
+    },
+    {
+      "label": "Progressive Bow",
+      "imagePath": "/items/progressive-bow.png"
+    },
+    {
+      "label": "Progressive Magic Meter",
+      "imagePath": "/items/progressive-magic-meter.png"
+    },
+    {
+      "label": "Progressive Picto Box",
+      "imagePath": "/items/progressive-picto-box.png"
+    },
+    {
+      "label": "Progressive Shield",
+      "imagePath": "/items/progressive-shield.png"
+    },
+    {
+      "label": "Progressive Sword",
+      "imagePath": "/items/progressive-sword.png"
+    },
+    {
+      "label": "Progressive Wallet",
+      "imagePath": "/items/progressive-wallet.png"
+    },
+    {
+      "label": "Skull Hammer",
+      "imagePath": "/items/skull-hammer.png"
+    },
+    {
+      "label": "Soul of Gohma",
+      "imagePath": "/items/soul-of-gohma.png"
+    },
+    {
+      "label": "Soul of Kalle Demos",
+      "imagePath": "/items/soul-of-kalle-demos.png"
+    },
+    {
+      "label": "Soul of Gohdan",
+      "imagePath": "/items/soul-of-gohdan.png"
+    },
+    {
+      "label": "Soul of Helmaroc King",
+      "imagePath": "/items/soul-of-helmaroc-king.png"
+    },
+    {
+      "label": "Soul of Jalhalla",
+      "imagePath": "/items/soul-of-jalhalla.png"
+    },
+    {
+      "label": "Soul of Molgera",
+      "imagePath": "/items/soul-of-molgera.png"
+    },
+    {
+      "label": "Spoils Bag",
+      "imagePath": "/items/spoils-bag.png"
+    },
+    {
+      "label": "Telescope",
+      "imagePath": "/items/telescope.png"
+    },
+    {
+      "label": "Tingle Statue",
+      "imagePath": "/items/tingle-statue.png"
+    },
+    {
+      "label": "Triforce Shard 1",
+      "imagePath": "/items/triforce-shard-1.png"
+    },
+    {
+      "label": "Triforce Shard 2",
+      "imagePath": "/items/triforce-shard-2.png"
+    },
+    {
+      "label": "Triforce Shard 3",
+      "imagePath": "/items/triforce-shard-3.png"
+    },
+    {
+      "label": "Triforce Shard 4",
+      "imagePath": "/items/triforce-shard-4.png"
+    },
+    {
+      "label": "Triforce Shard 5",
+      "imagePath": "/items/triforce-shard-5.png"
+    },
+    {
+      "label": "Triforce Shard 6",
+      "imagePath": "/items/triforce-shard-6.png"
+    },
+    {
+      "label": "Triforce Shard 7",
+      "imagePath": "/items/triforce-shard-7.png"
+    },
+    {
+      "label": "Triforce Shard 8",
+      "imagePath": "/items/triforce-shard-8.png"
+    }
+  ]
+}
